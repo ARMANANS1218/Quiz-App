@@ -1,0 +1,133 @@
+[
+      {
+        "id": 1,
+        "type": "multiple-choice",
+        "question": "Which planet is closest to the Sun?",
+        "options": ["Venus", "Mercury", "Earth", "Mars"],
+        "correctAnswer": "Mercury"
+      },
+      {
+        "id": 2,
+        "type": "multiple-choice",
+        "question": "Which data structure organizes items in a First-In, First-Out (FIFO) manner?",
+        "options": ["Stack", "Queue", "Tree", "Graph"],
+        "correctAnswer": "Queue"
+      },
+      {
+        "id": 3,
+        "type": "multiple-choice",
+        "question": "Which of the following is primarily used for structuring web pages?",
+        "options": ["Python", "Java", "HTML", "C++"],
+        "correctAnswer": "HTML"
+      },
+      {
+        "id": 4,
+        "type": "multiple-choice",
+        "question": "Which chemical symbol stands for Gold?",
+        "options": ["Au", "Gd", "Ag", "Pt"],
+        "correctAnswer": "Au"
+      },
+      {
+        "id": 5,
+        "type": "multiple-choice",
+        "question": "Which of these processes is not typically involved in refining petroleum?",
+        "options": ["Fractional distillation", "Cracking", "Polymerization", "Filtration"],
+        "correctAnswer": "Filtration"
+      },
+      {
+        "id": 6,
+        "type": "integer",
+        "question": "What is the value of 12 + 28?",
+        "correctAnswer": 40
+      },
+      {
+        "id": 7,
+        "type": "integer",
+        "question": "How many states are there in the United States?",
+        "correctAnswer": 50
+      },
+      {
+        "id": 8,
+        "type": "integer",
+        "question": "In which year was the Declaration of Independence signed?",
+        "correctAnswer": 1776
+      },
+      {
+        "id": 9,
+        "type": "integer",
+        "question": "What is the value of pi rounded to the nearest integer?",
+        "correctAnswer": 3
+      },
+      {
+        "id": 10,
+        "type": "integer",
+        "question": "If a car travels at 60 mph for 2 hours, how many miles does it travel?",
+        "correctAnswer": 120
+      },
+          {
+            "id": 11,
+            "type": "multiple-choice",
+            "question": "What is the capital of Japan?",
+            "options": ["Tokyo", "Osaka", "Kyoto", "Hiroshima"],
+            "correctAnswer": "Tokyo"
+          },
+          {
+            "id": 12,
+            "type": "multiple-choice",
+            "question": "Who wrote 'Romeo and Juliet'?",
+            "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+            "correctAnswer": "William Shakespeare"
+          },
+          {
+            "id": 13,
+            "type": "multiple-choice",
+            "question": "Which element has the atomic number 1?",
+            "options": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon"],
+            "correctAnswer": "Hydrogen"
+          },
+          {
+            "id": 14,
+            "type": "multiple-choice",
+            "question": "What is the largest ocean on Earth?",
+            "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+            "correctAnswer": "Pacific"
+          },
+          {
+            "id": 15,
+            "type": "multiple-choice",
+            "question": "Which country hosted the 2016 Summer Olympics?",
+            "options": ["China", "Brazil", "UK", "Russia"],
+            "correctAnswer": "Brazil"
+          },
+          {
+            "id": 16,
+            "type": "integer",
+            "question": "What is the value of 15 + 35?",
+            "correctAnswer": 50
+          },
+          {
+            "id": 17,
+            "type": "integer",
+            "question": "How many continents are there on Earth?",
+            "correctAnswer": 7
+          },
+          {
+            "id": 18,
+            "type": "integer",
+            "question": "In which year did World War II end?",
+            "correctAnswer": 1945
+          },
+          {
+            "id": 19,
+            "type": "integer",
+            "question": "What is the square root of 144?",
+            "correctAnswer": 12
+          },
+          {
+            "id": 20,
+            "type": "integer",
+            "question": "If a train travels at 80 mph for 3 hours, how many miles does it cover?",
+            "correctAnswer": 240
+          }
+    ]
+    
